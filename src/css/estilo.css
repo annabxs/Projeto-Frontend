@@ -1,0 +1,13 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --Letras-header: #FF9FC5;
+    --fundo-botão: #D9D9D9;
+    --fundo-footer: #96305A;
+    --fundo-header: #602540;
+    --fundo-cards: #e27bb1;
+}
