@@ -12,3 +12,64 @@
     --fundo-cards: #e27bb1;
 }
 
+body{
+    background-color: white;
+}
+
+header{
+    background-color: var(--fundo-header);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+    border: 20px;
+}
+#logo{
+    margin-left: 20px;
+    color: var(--Letras-header);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+
+}
+
+header nav ul li{
+    font-size: 20px;
+   margin-right: 20px;
+}
+
+header nav ul li a{
+    color: var(--Letras-header);
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s;
+}
+
+header nav ul li a:hover{
+    color: var(--fundo-cards);
+}
+
+#login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--fundo-botão);
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    color: var(--fundo-header);
+    transition: 0.5s;
+}
+
+#login:hover{
+    box-shadow: 2px 2px 2px grey;
+}
+
